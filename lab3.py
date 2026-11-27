@@ -11,6 +11,7 @@ else:
 
     discount = amount * rate / 100
     after_discount = amount - discount
+    gst = after_discount * 5 / 100
     payable = after_discount + gst
 
     print("Purchase amount: Rs.", amount)
